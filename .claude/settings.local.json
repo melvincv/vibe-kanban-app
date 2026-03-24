@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(mkdir -p /home/melvin/code/todo/frontend)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(pip install:*)",
+      "Bash(python3 -m pip install fastapi uvicorn sqlalchemy pydantic -q)",
+      "Bash(python3 -m ensurepip --default-pip)",
+      "Bash(apt-get install:*)",
+      "Bash(curl -s -X POST http://localhost:8000/api/boards/1/columns -H \"Content-Type: application/json\" -d '{\"\"name\"\": \"\"Done\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8000/api/columns/1/tasks -H \"Content-Type: application/json\" -d '{\"\"title\"\": \"\"Task 2\"\"}')",
+      "Bash(curl -s -X PATCH http://localhost:8000/api/tasks/1/move -H \"Content-Type: application/json\" -d '{\"\"column_id\"\": 2, \"\"position\"\": 0}')"
+    ]
+  }
+}
